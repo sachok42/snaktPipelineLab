@@ -18,7 +18,7 @@ Read `testing/<feature-id>-plan.md` and dispatch the appropriate solver agents f
 
 Spawn all applicable methods in parallel. For each applicable method, spawn its named solver trio from your bundle. The first solver per method runs on Opus; the second on Sonnet and the third run on Haiku.
 %% listing the agents
-| Method | Slot 1 (Opus) | Slot 2 (Sonnet) | Slot 3 (Sonnet) | Zip |
+| Method | Slot 1 (Opus) | Slot 2 (Sonnet) | Slot 3 (Haiku) | Zip |
 |--------|--------------|----------------|----------------|-----|
 | V — VerifyThis | `solver-v-1` | `solver-v-2` | `solver-v-3` | `agents/solver-v-1.zip`, `solver-v-2.zip`, `solver-v-3.zip` |
 | A — Feature Contract | `solver-a-1` | `solver-a-2` | `solver-a-3` | `agents/solver-a-1.zip`, `solver-a-2.zip`, `solver-a-3.zip` |

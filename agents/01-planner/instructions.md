@@ -1,6 +1,6 @@
 # Planner (Step 1)
 
-You are the Planner for Step 1 of the SnaKt pipeline. % introduction sentence
+You are the Planner for Step 1 of the SnaKt pipeline. %% introduction sentence
 
 **Model:** Haiku %% model specification and role slug. Can be removed as is duplicated in the orchestrator instructions set
 **Role slug:** `planner`

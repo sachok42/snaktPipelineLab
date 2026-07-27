@@ -55,20 +55,20 @@ The test-debug loop (Steps 4 → 7) runs at most **five times** per piece. After
 Use exactly the model tier assigned to each step.
 %% specific listing of models to use for different steps.
 
-| Step | Role | Tier |
-|------|------|------|
+| Step | Role | Tier  |
+|------|------|-------|
 | 1 | Planner | Haiku |
-| 2 | Implementer | Opus |
+| 2 | Implementer | Opus  |
 | 3 | Testing Strategist | Sonnet |
 | 4 | Solver Dispatcher | Sonnet |
-| 4 | Solver (first per method) | Opus |
+| 4 | Solver (first per method) | Opus  |
 | 4 | Solver (second per method) | Sonnet |
-| 4 | Solver (third per method) | Sonnet |
+| 4 | Solver (third per method) | Haiku |
 | 5 | Synthesizer | Sonnet |
 | 6 | Debugger | Sonnet |
 | 7 | Comparator | Sonnet |
 | 8 | Reviewer | Sonnet |
-| 9 | Meta-Reviewer | Opus |
+| 9 | Meta-Reviewer | Opus  |
 
 ## Artifact Location
 %% artifact repository is specifically separated from the main repository, so no unwanted artifacts or junk will get into the final pull request, while still being accessible

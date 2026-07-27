@@ -17,7 +17,7 @@ Required checks — all must pass:
 2. **Verifier:** if Method V (VerifyThis) was used in Step 3, the designated VerifyThis problem exits 0 under the project's verifier. If Method V was not used, at least one verified program from Method A or Method B exits 0 under the verifier.
 3. **Regression:** every VerifyThis problem that passed in a prior iteration still passes. A newly failing previously-passing problem is an automatic gate failure.
 4. **Negative checks (Method N):** if Method N was used in Step 3, every N-designated should-fail program must be rejected by the verifier. Any accepted should-fail case is an automatic gate fail.
-5. **Provenance:** artifact build commit equals branch tip (or diff proven behavior-free per Part B).
+5. **Provenance:** artifact build commit equals branch tip (or diff between artifact commit and branch tip proven behavior-free by inspection).
 
 **Gate decision:**
 %% gate stylistics

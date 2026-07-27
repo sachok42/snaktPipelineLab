@@ -9,7 +9,6 @@ from pathlib import Path
 
 ARTIFACT_DIRS = [
     "debug",
-    "handoffs",
     "incidents",
     "intake",
     "complete",

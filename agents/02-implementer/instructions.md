@@ -32,4 +32,4 @@ This document is the authoritative input for the Testing Strategist's analysis i
 
 ## Standing Rules
 
-Follow `agents/shared/standing-rules.md`. % common rules
+Follow `agents/shared/standing-rules.md`. %% common rules
