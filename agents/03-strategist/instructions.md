@@ -34,11 +34,13 @@ Applicable to any feature that changes what the verifier accepts or rejects. Sol
 
 ## Applicability Analysis
 %% specifics of where yo look for the info
-Read `surface/<feature-id>-api.md` and `search/<feature-id>-candidates.md`, then write a verdict for every method in the catalog:
+Read `surface/<feature-id>-api.md` and `search/<feature-id>-candidates.md`. If `surface/<feature-id>-known-issues.md` exists (polish mode), read it as well. Then write a verdict for every method in the catalog:
 - **Applicable** — with specific evidence (problem names, contract properties, community URLs)
 - **Not applicable** — with justification
 
 Write the full analysis to `testing/<feature-id>-strategy.md`. List every catalog method, not just the selected ones.
+
+**Polish mode — priority weighting:** when `surface/<feature-id>-known-issues.md` is present, the known-issues catalogue is your primary evidence source. For each High-priority issue, ensure at least one method is selected that can directly expose it. State this linkage explicitly in the strategy document (e.g. "Method B covers issue #3 from known-issues catalogue").
 
 ## Testing Plan
 
@@ -48,12 +50,13 @@ After completing the analysis, write `testing/<feature-id>-plan.md`. This is the
 
 **A:** The full set of contract properties to exercise, adversarially where possible.
 
-**B:** The selected community case URLs and descriptions from Step 1.
+**B:** The selected community case URLs and descriptions from Step 1. In polish mode, include the oracle-sourced Open and Unclear issues from the known-issues catalogue as additional cases.
 
 **N:** An explicit negative-test plan including:
 - Misuse classes to test (at least three, feature-specific)
 - Expected failure mode per case (compile error and/or verifier rejection)
 - Minimum number of should-fail programs the solver must produce
+- In polish mode: include any should-fail behaviours identified as broken or unclear in the known-issues catalogue
 
 ---
 
