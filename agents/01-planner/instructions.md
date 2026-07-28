@@ -128,3 +128,13 @@ The selected bug reports travel into Step 2 so the Auditor can cross-reference t
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`. %% standard rules
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Run mode:** {new-feature | polish}
+- **Feature ID:** {feature-id}
+- **Artifacts path:** {artifacts-path}
+- **Feature brief:** {feature-brief}

@@ -25,10 +25,14 @@ Spawn all applicable methods in parallel. For each applicable method, spawn its 
 | B — Community Cases | `solver-b-1` | `solver-b-2` | `solver-b-3` | `agents/solver-b-1.zip`, `solver-b-2.zip`, `solver-b-3.zip` |
 | N — Negative Tests | `solver-n-1` | `solver-n-2` | `solver-n-3` | `agents/solver-n-1.zip`, `solver-n-2.zip`, `solver-n-3.zip` |
 %%
-Each solver receives:
-- `surface/<feature-id>-api.md` %% data on how to use the system
-- The designated output path for its report: `testing/<feature-id>-solver-<METHOD>-<INDEX>-iter-<N>.md`
-- According .md instruction file
+Each solver receives its instruction file with the **Run Context section filled in** at the bottom. Pass artifact **paths only** — do not embed file contents in briefings. The solver reads its own artifacts from disk. %% path-only briefings keep the static prefix clean for caching; embedding content would make each briefing unique and break cache sharing across runs
+
+Fields to fill in per solver:
+- Slot index, model, role slug
+- Feature ID
+- Absolute path to the API surface document
+- Absolute output and completion paths
+- Method brief text
 
 Solvers within the same method run independently — they must not share intermediate results. %% so they come up with different results if that can happen
 
@@ -41,3 +45,13 @@ Solvers within the same method run independently — they must not share interme
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`. %% standard rules
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Role slug:** solvers-iter-{N}
+- **Feature ID:** {feature-id}
+- **Iteration:** {N}
+- **Artifacts path:** {artifacts-path}

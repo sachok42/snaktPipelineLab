@@ -39,3 +39,12 @@ All outputs go to the pipeline artifacts repository (not the feature branch):
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`. %% general rules
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Feature ID:** {feature-id}
+- **Artifacts path:** {artifacts-path}
+- **Transcript paths:** {transcript-paths}

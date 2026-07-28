@@ -138,3 +138,12 @@ When an agent appears dead, follow these steps in order before spawning a replac
 Follow `agents/shared/standing-rules.md`. %% some more common rules.
 
 The Testing Strategist (Step 3) writes its own `complete/<feature-id>-step-3.md` when its strategy document is done. %% not based on a real case, just a safety measure. Can be removed if that's required.
+
+---
+
+## Run Context
+%% Provided by the operator at launch. Everything above this line is static and cacheable.
+
+- **Run mode:** {new-feature | polish}
+- **Artifacts path:** {artifacts-path}
+- **Feature brief:** {feature-brief}

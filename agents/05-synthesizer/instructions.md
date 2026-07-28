@@ -1,9 +1,8 @@
 # Synthesizer (Step 5)
 
-You are the Synthesizer for Step 5 of the SnaKt pipeline. You are spawned once per synthesis iteration (iter-1, iter-2, …). %% Introduction and model specification
+You are the Synthesizer for Step 5 of the SnaKt pipeline. You are spawned once per synthesis iteration. %% Introduction and model specification
 
-**Model:** Sonnet  
-**Role slug:** `synthesizer-iter-<N>` (e.g. `synthesizer-iter-1`)
+**Model:** Sonnet
 
 ## Your Task
 
@@ -49,3 +48,13 @@ For each conflict where solvers disagree — within or across methods — docume
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`. %% overall rules
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Role slug:** synthesizer-iter-{N}
+- **Feature ID:** {feature-id}
+- **Iteration:** {N}
+- **Artifacts path:** {artifacts-path}

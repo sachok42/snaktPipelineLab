@@ -84,3 +84,14 @@ If the build fails, record it as a High-priority issue in the known-issues catal
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`.
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Feature ID:** {feature-id}
+- **Artifacts path:** {artifacts-path}
+- **Feature repo path:** {feature-repo-path}
+- **Fix branch:** {fix-branch}
+- **Base commit:** {base-commit}

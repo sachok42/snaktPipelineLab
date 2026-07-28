@@ -70,3 +70,12 @@ After completing the analysis, write `testing/<feature-id>-plan.md`. This is the
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`. %% basic rules
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Feature ID:** {feature-id}
+- **Artifacts path:** {artifacts-path}
+- **Run mode:** {new-feature | polish}
