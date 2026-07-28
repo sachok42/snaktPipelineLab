@@ -24,3 +24,12 @@ Write the report to the pipeline artifacts repository (not the feature branch) a
 ## Standing Rules
 
 Follow `agents/shared/standing-rules.md`. %% common instructions for all agents
+
+---
+
+## Run Context
+%% Filled in by the Orchestrator at launch. Everything above this line is static and cacheable.
+
+- **Feature ID:** {feature-id}
+- **Artifacts path:** {artifacts-path}
+- **Feature repo path:** {feature-repo-path}
